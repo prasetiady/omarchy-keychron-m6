@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "keychron-m6.panel",
+  "id": "prasetiady.omarchy-keychron-m6",
   "name": "Keychron M6 Panel",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "prasetiady",
   "license": "MIT",
   "description": "Battery level and live configuration for a Keychron M6 mouse over the 2.4 GHz receiver, USB cable, or Bluetooth.",

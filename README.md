@@ -31,7 +31,7 @@ the widget ignores them.
    This step needs `sudo`:
 
    ```bash
-   cd ~/.config/omarchy/plugins/keychron-m6.panel
+   cd ~/.config/omarchy/plugins/prasetiady.omarchy-keychron-m6
    sudo install -m 644 70-keychron-m6.rules /etc/udev/rules.d/
    sudo udevadm control --reload && sudo udevadm trigger --subsystem-match=hidraw
    ```
@@ -45,7 +45,7 @@ the widget ignores them.
    to the end of `~/.config/hypr/input.lua`:
 
    ```lua
-   dofile(os.getenv("HOME") .. "/.config/omarchy/plugins/keychron-m6.panel/hypr/pointer.lua")
+   dofile(os.getenv("HOME") .. "/.config/omarchy/plugins/prasetiady.omarchy-keychron-m6/hypr/pointer.lua")
    ```
 
    Hyprland reloads the file when you save it, and runs the line every time it
@@ -119,7 +119,7 @@ mouse" and keeps the last values it read.
 write, and you can run it yourself:
 
 ```bash
-cd ~/.config/omarchy/plugins/keychron-m6.panel
+cd ~/.config/omarchy/plugins/prasetiady.omarchy-keychron-m6
 ./keychron-ctl status
 ./keychron-ctl set rate 1000
 ./keychron-ctl buttons set 9 shortcut super+shift+f13
@@ -195,8 +195,8 @@ value before it calls `hl.device` with `accel_profile` and `scroll_factor`.
 To run the widget from a clone instead of the installed copy:
 
 ```bash
-ln -s "$PWD" ~/.config/omarchy/plugins/keychron-m6.panel
-omarchy plugin enable keychron-m6.panel
+ln -s "$PWD" ~/.config/omarchy/plugins/prasetiady.omarchy-keychron-m6
+omarchy plugin enable prasetiady.omarchy-keychron-m6
 ```
 
 The shell doesn't watch a symlinked plugin folder. After you edit `Panel.qml`,
@@ -220,13 +220,13 @@ the mouse first if you remapped buttons.
 1. Reset the mouse:
 
    ```bash
-   ~/.config/omarchy/plugins/keychron-m6.panel/keychron-ctl reset
+   ~/.config/omarchy/plugins/prasetiady.omarchy-keychron-m6/keychron-ctl reset
    ```
 
 2. Remove the plugin:
 
    ```bash
-   omarchy plugin remove keychron-m6.panel
+   omarchy plugin remove prasetiady.omarchy-keychron-m6
    ```
 
 3. Delete the `dofile` line from `~/.config/hypr/input.lua`, and delete the

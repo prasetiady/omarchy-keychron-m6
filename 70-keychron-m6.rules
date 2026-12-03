@@ -1,5 +1,5 @@
 # Give the logged-in user access to the Keychron M6 (PixArt 3311 version) and
-# its Link-KM receiver, so the keychron-m6.panel widget can read battery and
+# its Link-KM receiver, so the prasetiady.omarchy-keychron-m6 widget can read battery and
 # settings from the mouse. Other Keychron devices, keyboards included, keep
 # their default root-only permissions.
 #

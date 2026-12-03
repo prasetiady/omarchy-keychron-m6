@@ -15,8 +15,8 @@ import "Model.js" as Model
 // acceleration and scroll speed are Hyprland settings for this computer.
 Panel {
   id: root
-  moduleName: "keychron-m6.panel"
-  ipcTarget: "keychron-m6.panel"
+  moduleName: "prasetiady.omarchy-keychron-m6"
+  ipcTarget: "prasetiady.omarchy-keychron-m6"
 
   Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
 

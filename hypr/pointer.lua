@@ -1,9 +1,9 @@
 -- Pointer acceleration and scroll speed for the Keychron M6, set from the
--- keychron-m6.panel bar widget.
+-- prasetiady.omarchy-keychron-m6 bar widget.
 --
 -- Load it from ~/.config/hypr/input.lua:
 --
---   dofile(os.getenv("HOME") .. "/.config/omarchy/plugins/keychron-m6.panel/hypr/pointer.lua")
+--   dofile(os.getenv("HOME") .. "/.config/omarchy/plugins/prasetiady.omarchy-keychron-m6/hypr/pointer.lua")
 --
 -- The widget stores each choice as plain data under
 -- ~/.local/state/keychron-m6/, never as Lua: device names come from USB and
